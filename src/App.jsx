@@ -374,7 +374,7 @@ function ContactPage() {
         >
           <Mail size={16} color={COLORS.amber} /> [your email]
         </div>
-        <div
+        <a href="https://www.linkedin.com/in/jaya-krishna-g-398617388/" target="_blank" rel="noreferrer"
           style={{
             ...mono,
             display: "flex",
@@ -388,8 +388,8 @@ function ContactPage() {
             fontSize: 14,
           }}
         >
-          <Send size={16} color={COLORS.amber} /> [your LinkedIn URL]
-        </div>
+          <Send size={16} color={COLORS.amber} /> linkedin.com/in/jaya-krishna-g
+        </a>
       </div>
     </div>
   );
