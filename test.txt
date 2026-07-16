@@ -1,0 +1,2 @@
+pbpaste > test.txt
+wc -l test.txt
